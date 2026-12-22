@@ -1,6 +1,6 @@
 # Evidence behind the ai-seo checks
 
-Collected October 2026, updated November 2026. AI search changes fast, so treat every number here as a
+Collected October 2026, updated December 2026. AI search changes fast, so treat every number here as a
 snapshot and re-check the source before quoting it to a client. Studies show
 correlation, not cause.
 
@@ -11,7 +11,18 @@ correlation, not cause.
   need to break content into chunks or write in an AI style. Making pages for query
   fan-out variations falls under the scaled content abuse policy.
   Source: developers.google.com/search/docs/fundamentals/ai-optimization-guide
-  (updated 2026-07-10).
+  (checked 2026-12-22). The same guide tells site owners to skip "inauthentic mentions"
+  and asks for non-commodity content: first-hand experience and a point of view that a
+  summary of existing pages can't supply.
+- Google's spam policies define spam to include "attempting to manipulate generative AI
+  responses in Google Search."
+  Source: developers.google.com/search/docs/essentials/spam-policies
+  (checked 2026-12-22).
+- AI Overviews start from the ranked results for the query, may run related searches,
+  then link the pages that support the answer, balancing relevance, quality, and a
+  diverse set of sources.
+  Source: developers.google.com/search/docs/fundamentals/gen-ai-attribution-factuality
+  (published 2026-11-24).
 - The helpful content guidance lists changing page dates to seem fresh and
   fabricated creator profiles (AI headshots, made-up names, false credentials) as
   warning signs, and says Google has no preferred word count.
@@ -27,7 +38,8 @@ correlation, not cause.
   and the site must be opted in to generative AI features. Search Console has had an
   opt-out toggle (covering AI Overviews, AI Mode, and AI in Discover) since June,
   global from 2026-08-31; Google says it doesn't affect regular rankings.
-  Sources: developers.google.com/search/docs/appearance/ai-features and
+  Sources: developers.google.com/search/docs/fundamentals/gen-ai-controls (2026-11-24;
+  the older ai-features page was removed on 2026-12-02) and
   blog.google/products-and-platforms/products/search/new-controls-website-owners
   (2026-06-03).
 - Google says llms.txt is not used by Search and is neutral for rankings
@@ -36,6 +48,22 @@ correlation, not cause.
 
 ## Who gets cited
 
+- Ranking is the gate. Across 897 pages and 125 queries, pages in Google's top 5 were
+  cited in 36.4% of AI Overviews and pages at positions 45 to 80 in 1.3%. Both groups
+  scored the same on a ten-point structure rubric (4.76 against 4.74), so clean
+  structure alone didn't separate them. A small study by an SEO consultant.
+  Source: seobythehour.com/studies/ai-overview-citation-study (2026-12-01).
+- Self-promotional "best X" lists fell from 33% to 11% of AI Overview citations between
+  December 2025 to May 2026 and November to December 2026. Company lists that left
+  their own company out held at 11% to 13%, and YouTube doubled to 22%. Based on 44
+  popular searches, from a company that sells listicle software; on narrower searches
+  lists were still 54% of citations.
+  Source: listbrew.ai/blog/listicle-citations-drop-in-ai-overviews (2026-12-11).
+- Blog posts were the most-cited page type on five of six AI engines, and 57% of
+  citations for informational prompts, across 10.8 million citations from April to
+  September 2026. ChatGPT is the exception: it moved toward product, pricing, and docs
+  pages, and its list citations fell from 26.9% to 14.5% in a quarter.
+  Source: slatehq.com/data-studies/slate-llm-citation-study (2026-11-26).
 - Only 37.9% of AI Overview citations come from the top 10 organic results for the
   original query, down from 76% in mid-2025. Ahrefs attributes the drop to query
   fan-out: the engine searches related sub-queries and cites pages ranking for those.
@@ -52,7 +80,6 @@ correlation, not cause.
 - ChatGPT and Perplexity cite fresher pages than Google's organic results do; AI
   Overviews showed no such preference.
   Source: ahrefs.com/blog/do-ai-assistants-prefer-to-cite-fresh-content (2025-07).
-
 - Adding JSON-LD schema showed no meaningful citation lift in AI Overviews, AI Mode,
   or ChatGPT. Source: ahrefs.com/blog/schema-ai-citations (2026-05-11).
 - Word count barely correlates with AI Overview citation (0.04), and 53% of cited
@@ -86,6 +113,21 @@ correlation, not cause.
 
 ## What it does to clicks
 
+The first two use the click data Google released on 2026-12-01; the older studies below
+them estimated clicks from outside.
+
+- Across 143 sites, AI features drove 13.6% of the median site's Google clicks from
+  September to November 2026. AI clicks held steady (+1%) while regular search clicks
+  fell 14% against the summer. An AI link was clicked about 17% less than a regular
+  result site by site, but on blog posts and guides the same page's AI click-through
+  rate ran 1.4 times its regular one.
+  Source: siegemedia.com/research/google-ai-ctr (2026-12-03).
+- Across 52 other sites, AI search brought 14.0% of web clicks. Definitions and
+  explainers collected impressions without clicks (one "what is" guide: 2.26 million
+  impressions, 743 clicks), and pages where the reader could do something got the
+  clicks.
+  Source: searchengineland.com/what-new-google-ai-search-click-data-reveals-503744
+  (2026-12-04).
 - An AI Overview correlates with a 58% lower click-through rate for the top result.
   Source: ahrefs.com/blog/ai-overviews-reduce-clicks-update (2026-02-04).
 - Organic CTR on queries with an AI Overview fell to 1.3% in December 2025 and was
@@ -95,7 +137,7 @@ correlation, not cause.
   (2026-04-24).
 - Searchers clicked a result on 8% of visits with an AI summary, against 15% without.
   Source: pewresearch.org (2025-07-22).
-- AI assistants still send a small share of total site traffic, so measure them, but
+- AI assistants such as ChatGPT still send a small share of total site traffic, so measure them, but
   don't trade search rankings for them.
   Source: seranking.com/blog/ai-traffic-research-study (2026).
 
@@ -112,13 +154,19 @@ correlation, not cause.
 
 ## Measuring it
 
-- Search Console's generative AI performance reports (Search and Discover) show
-  impressions, pages, countries, and devices, but no clicks. Global since
-  2026-08-31. Source: developers.google.com/search/blog/2026/06/gen-ai-performance-reports.
-  A logging error reportedly under-counted these impressions on 2026-11-09 to 11
-  (and on 2026-08-13 to 17, later restored), so don't read a dip on those days as a
-  loss. Source: mojodojo.io/blog/gemini-4-hydrogen-default-ai-mode (secondary;
-  confirm against Search Console's own annotations).
+- Search Console's generative AI performance reports (Search and Discover) added clicks
+  and click-through rate on 2026-12-01, by page, country, device, and date. The Insights
+  report groups AI queries and shows impression share in five bands, for groups with
+  more than 100 impressions; that card is rolling out gradually. There are no
+  individual queries and no average position.
+  Source: developers.google.com/search/blog/2026/12/search-generative-ai-insights.
+- The same data is in the Search Console API with `scope` set to `generativeAi`, back to
+  2026-05-18.
+  Source: developers.google.com/search/blog/2026/12/search-console-api-ai-platforms
+  (2026-12-09).
+- Google logging errors under-counted these impressions on 2026-11-09 to 11 and
+  2026-08-13 to 17, so don't read a dip on those days as a loss.
+  Source: support.google.com/webmasters/answer/6211453.
 - Bing Webmaster Tools has an AI Performance report with Copilot citations and
   grounding queries, also without clicks (public preview, 2026-02).
   Source: searchinfluence.com/blog/bing-ai-performance-report-copilot-citations

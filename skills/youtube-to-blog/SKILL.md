@@ -2,7 +2,7 @@
 name: youtube-to-blog
 description: "Turns a YouTube video or transcript into a standalone, publish-ready blog post organized around the reader's question, not the video's timeline. Use when the user says 'turn this video into a blog post' or 'repurpose this video', or pastes a YouTube link or transcript. For a topic or keyword, see article."
 metadata:
-  version: 0.4.1
+  version: 0.4.2
 ---
 
 # YouTube to blog
@@ -80,7 +80,7 @@ embedding is on. If you are writing to a file, the file holds only the post.
 Then, below a `---` line (or in your reply when you wrote a file), short notes: the
 meta title, description, and slug if you wrote them, up to three timestamps worth a
 screenshot, a reminder to add VideoObject structured data if the CMS doesn't, and any
-assumption you made. Under 100 words.
+assumption you made. Keep them short, but list every claim the author should check.
 
 ## Related skills
 

@@ -2,7 +2,7 @@
 name: house-style
 description: "Audits a draft against the collection's writing rulebook of AI tells without rewriting it, and records a blog's own style variations. The rulebook is the shared standard every writing skill reads. Use when the user says 'house style', 'style guide', 'does this follow our style', 'audit this draft', or 'set our writing rules'. For rewriting an AI-sounding draft, see humanize. For niche, audience, and voice setup, see blog-context."
 metadata:
-  version: 0.4.0
+  version: 0.5.0
 ---
 
 # House style
@@ -43,7 +43,9 @@ mention the conflict in one line.
 
 ## Output (audit mode)
 
-- A one-line verdict: does this read human, and the top three reasons.
+- A one-line verdict: does this read human, and the top three reasons. Judge the
+  text, not the author: these patterns turn up in human writing too, so never state
+  or imply that someone used AI.
 - A table of violations: tier (hard rule, shape fix, shape judgment call, or
   frequency tell), pattern, offending quote, fix. Order it by damage: hard-rule hits
   and shape fixes first, then judgment calls, then frequency tells. A hit that fits

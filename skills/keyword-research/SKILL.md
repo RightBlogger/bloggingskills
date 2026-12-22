@@ -2,7 +2,7 @@
 name: keyword-research
 description: "Turns a seed topic into a keyword set for one post: a primary keyword with its runner-up, related terms grouped by search intent, and the questions readers ask. Use when the user says 'keyword research', 'what keyword should I target', 'find keywords for', or 'what do people search for'. For the live top results and a brief, see serp-analysis. For planning many posts, see content-plan."
 metadata:
-  version: 0.4.0
+  version: 0.4.1
 ---
 
 # Keyword research
@@ -54,8 +54,10 @@ hand off ideas, not strings to paste verbatim.
    and flag which ones a smaller site can realistically win.
 5. Flag click risk. Quick definitions, conversions, and simple facts are usually
    answered on the results page by an AI Overview, so they bring few visits even at
-   position one. Favor queries where the reader needs to compare, decide, or follow
-   steps, and say which terms carry the risk.
+   position one. Favor queries where the reader needs to compare, decide, follow
+   steps, or use something (a template, a calculator), and say which terms carry the
+   risk. If Search Console's generative AI report is available, its clicks and
+   click-through rate by page show which of the site's topics already work this way.
 
 ## Use real data when it is available
 

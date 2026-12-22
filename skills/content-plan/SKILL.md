@@ -2,7 +2,7 @@
 name: content-plan
 description: "Plans what a blog should publish next: a ranked list of posts, each with one keyword, one intent, a pillar, and an angle only this blog can back, plus lists of posts to refresh, merge, or cut. Use when the user asks what to write about, wants a content plan, calendar, or topic clusters, asks which old posts to update, or asks whether their posts cannibalize each other. For one post's keyword set, see keyword-research. For updating one decaying post, see refresh."
 metadata:
-  version: 0.2.1
+  version: 0.2.2
 ---
 
 # Content plan
@@ -38,7 +38,9 @@ by what to write first, and the candidates you cut are listed with their reasons
      at striking distance (an average position of about 5 to 20), where the site is
      already close. Check the page earning those impressions: if it's built for the
      query, it goes on the refresh list instead; if it only ranks in passing, plan
-     the new post and have that page link to it.
+     the new post and have that page link to it. If its Insights report lists
+     generative AI query groups, add the ones trending up and the core topics where
+     the site's impression share is low.
    - The real problems and questions in the audience section (keyword-research can
      expand any one of them).
    - Comparisons, alternatives, and "how to choose" decisions readers face.

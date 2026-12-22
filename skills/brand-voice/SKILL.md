@@ -2,7 +2,7 @@
 name: brand-voice
 description: "Captures a person's or brand's writing voice from samples into a reusable profile the other skills write in. Use when the user shares writing samples or says 'make it sound like me', 'match my voice', 'capture my writing style', or 'it doesn't sound like us'. For removing AI tells with no captured voice, see humanize. For niche and audience setup, see blog-context."
 metadata:
-  version: 0.3.0
+  version: 0.4.0
 ---
 
 # Brand voice
@@ -69,6 +69,12 @@ read it.
    "conversational" or "witty."
 4. If the author writes in clearly different modes (long posts versus short social
    posts, say), note per trait which mode it belongs to rather than averaging them.
+
+5. Learn from edits. When the author has revised something written in their voice,
+   compare the two versions. A change they make more than once is a trait the profile
+   missed or got wrong: add it with their version as the example, or fix the trait it
+   contradicts. Keep the profile short by replacing traits, not piling up bans; a model
+   told only what to avoid reaches for the nearest substitute.
 
 ## Output
 

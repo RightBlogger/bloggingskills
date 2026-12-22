@@ -37,7 +37,19 @@ defaults: a particular reader in mind, specific facts, plain words, a clear opin
 The hard rules apply while you draft; the rest of this file is the checklist you run
 on the draft, not a list of words to steer around sentence by sentence. When you
 edit someone else's text, fix every hard-rule hit, fix frequency tells only where
-they repeat or stack, and leave the rest of the author's choices alone.
+they repeat or stack, and leave the rest of the author's choices alone. Change
+sentences in place rather than regenerating the piece: a 2026 study (EMNLP,
+2026.emnlp-main.1725) found that AI-edited human text stays close to human writing on
+the measures that give generated text away.
+
+**The lists date; the habits don't.** Each model generation drops the words people
+caught and picks up new ones. By late 2026 "delve" and "tapestry" were close to gone,
+and "rather than" and "this matters" had taken over. When a phrase that isn't listed
+here keeps turning up in a draft, treat it the same way.
+
+**Tells describe text, not authors.** People write every one of these too, and one
+hit proves nothing. Use this file to improve a draft, never to rule that someone
+used AI.
 
 **One hit, one rule.** When a phrase breaks two rules, file it under the more
 serious one: a hard rule over a shape habit, a shape habit over a frequency tell.
@@ -59,9 +71,10 @@ a license to flatten every draft to the same surface.
 
 1. **No em or en dashes in prose.** Models lean on them (—, –) as a rhythm crutch.
    Use a comma, a colon, parentheses, or two sentences. Number ranges take a plain
-   hyphen or "to" ("3 to 5"). The only exceptions are a captured voice that uses
-   them on purpose and dialogue in languages whose convention opens a spoken line
-   with a dash.
+   hyphen or "to" ("3 to 5"). A spaced hyphen ( - ) in the same spot is the same
+   crutch in disguise, so rewrite the sentence. The only exceptions are a captured
+   voice that uses them on purpose and dialogue in languages whose convention opens a
+   spoken line with a dash.
 2. **Plain ASCII punctuation.** Straight quotes, not curly ones. No unicode arrows
    (→, ⇒); write "->" or rewrite the sentence. The publishing layer may restyle
    quotes later, but the draft stays plain.
@@ -103,10 +116,16 @@ a license to flatten every draft to the same surface.
 - Heavy: "The dashboard serves as the team's single source of truth."
 - Plain: "The dashboard is the team's source of truth."
 
-**Adverbs that inflate.** quietly, deeply, fundamentally, remarkably, arguably,
-truly, incredibly, genuinely, honestly. They paint an ordinary statement as a
-profound one. Delete them,
-or prove the point.
+**Adverbs that inflate or soften.** quietly, deeply, fundamentally, remarkably,
+arguably, truly, incredibly, genuinely, and honestly paint an ordinary statement as a
+profound one. simply, essentially, and "plenty of" make it sound friendly, and models
+sprinkle them in when they rewrite. Delete them, or prove the point. "Roughly" is for
+real estimates only.
+
+**Ratings with no evidence.** meaningful, dependable, thoughtful, practical, steady,
+deliberate, powerful. They grade a thing without describing it. Give the fact that
+earned the grade: "a dependable host" becomes "a host with two outages in three
+years," if the source says so.
 
 **Grand nouns for plain things.** "journey" for any process, "realm" for any area,
 "tapestry" for anything with parts. Name the actual thing.
@@ -138,13 +157,25 @@ start wondering if these are four different products. Pick a name and reuse it.
 
 ## Sentence-level tics
 
-**Negative-then-positive reframes, the most common single tell.** "It's not X, it's
+**Negative-then-positive reframes.** The one readers name first. "It's not X, it's
 Y." / "This isn't about A; it's about B." Plus the staccato version, "Not louder.
 Not flashier. Just better.", the cross-sentence form, "The problem was never the
 budget. The problem was the plan.", and the tagline tail, "a pipeline, not a
 prompt."
 - Tell: "It's not a feature. It's a philosophy."
 - Fix: state the point straight. One reframe per piece, at most.
+
+**Corrective framing, the reframe's quieter successor.** "Rather than," "not simply,"
+"less like X and more like Y," "should not be confused with," "this does not
+establish." Each corrects a mistake the reader never made. "Rather than" ran at about
+four times the human rate in two separate November 2026 studies (Mnemosyne Research
+Labs and Zavus).
+- Tell: "Rather than relying on guesswork, the tool tracks spend."
+- Fix: "The tool tracks spend." Keep the contrast only when the reader is choosing
+  between the two things.
+
+**Benefits with no cost.** "Without sacrificing quality," "without losing control,"
+"without the hassle." Most choices cost something. Name the cost, or drop the clause.
 
 **Question, then a clipped answer.** Posing a question nobody asked and snapping back
 a fragment for drama. Includes the how-to version: "Need it faster? Cache it."
@@ -165,6 +196,12 @@ shift," "...highlighting the need for change." End on the fact.
 **Throat-clearing transitions.** "It's worth noting," "Importantly," "Notably,"
 "Interestingly." They announce significance instead of delivering it. Cut them and
 the sentence gets stronger.
+
+**Telling the reader it matters.** "This matters because," "Why this matters," "That
+distinction matters," "What matters most is." State the consequence and the reader
+will see that it matters.
+- Tell: "This matters because slow pages lose readers."
+- Fix: "Slow pages lose readers."
 
 ## Rhythm and paragraphs
 
@@ -236,11 +273,12 @@ still matters," "the load-bearing assumption," "the through line," "sits at the
 intersection of." These phrases display the writer instead of carrying the idea, and
 they drag in connotations nobody chose. When a literal phrase exists, use it.
 
-**Compressed shorthand.** The opposite failure, which writers report from some newer
-models: dropped articles, undefined acronyms, references the reader can only decode
-three sentences later, a sentence that doesn't resolve until its last word. Write
-for a smart reader with no context: define a term before you use it, and put the
-point first.
+**Compressed shorthand.** The opposite failure, common in newer models that write
+tersely by default: dropped articles, undefined acronyms, references the reader can
+only decode three sentences later, a sentence that doesn't resolve until its last word. Write
+for a smart reader with no context: use whole sentences, define a term before you use
+it, and put the point first. Cut repetition to save words, never grammar or a fact the
+reader needs.
 
 ## Formatting tells
 
@@ -252,9 +290,11 @@ the tidy, self-announcing post), may carry a plain label such as "Key takeaways.
 Number headings only when the numbers mean something: the steps of a how-to or the
 entries of a list post. Work keywords in only where they read naturally.
 
-**Lists are the exception; prose is the default.** More than two or three lists in a
-post means you're leaning on them. Reserve lists for real sequences or
-quick-reference items. Don't nest them.
+**Lists where the content is a list.** Steps in order, items to gather, options the
+reader will scan or come back to: use a list, and don't bury them in a paragraph.
+Reasoning, stories, and explanations go in prose. A post where most sections turn into
+bullets is leaning on them. Don't nest lists. When a quote or code block belongs to a
+bullet, indent it under that bullet so the list stays whole.
 
 **Bold sparingly.** A key phrase here and there, never whole sentences, never every
 other line.
@@ -268,7 +308,10 @@ dress up prose, no. Set it up with a sentence and state the takeaway after.
 day," "All in all." Good writing lands the ending without flagging it.
 
 **Recaps inside recaps.** Telling the reader what you'll cover, covering it, then
-summarizing it, at every level of the piece. Say it once.
+summarizing it, at every level of the piece. Say it once. The version that survives a
+cleanup is the wrap-up line: a neat sentence at the end of each section or paragraph
+that restates what it just said. Read only the last sentence of every section in a row.
+If they all sound like conclusions, cut them and end on the last fact.
 
 **The beaten metaphor.** Introducing one image and riding it through the whole article
 (every paragraph circling back to "the engine room"). Use it once, then let it go.
@@ -380,8 +423,9 @@ Run this on every draft. It takes a minute and catches most of the damage.
 1. Read the first and last paragraphs together. If the close recaps, rewrite it to
    end on something new; keep the conclusion itself. Cut a roadmap paragraph, and
    cut a summary block unless it's the one a long reference post earned.
-2. Search the text for "—" (em dash), "–", "→", "serves as", "it's not",
-   "isn't just", "here's the", "let's dive", "in this post", "gone are the days",
+2. Search the text for "—" (em dash), "–", " - ", "→", "serves as", "it's not",
+   "isn't just", "rather than", "matters", "without sacrificing", "here's the",
+   "let's dive", "in this post", "gone are the days",
    "in conclusion", "key takeaways", "delve", "landscape", "moreover",
    "furthermore", "studies show", "experts say", "**" at the start of a list item.
    Fix every hard-rule hit and every "gone are the days" or "in this post" hit. For
@@ -392,7 +436,8 @@ Run this on every draft. It takes a minute and catches most of the damage.
 4. Check every number, name, quote, and claim of experience against your source
    material. If you can't point to where it came from, it goes. When you edit an
    author's draft, their own stated facts count as source: keep them and flag any
-   worth checking.
+   worth checking. Recalculate every total, percentage, and difference, yours and
+   the author's, with code if you can run it.
 5. Could a sentence sit unchanged in a competitor's post on the same topic? Sharpen it
    or cut it.
 6. Did you make each point once, or dress the same one up five times?

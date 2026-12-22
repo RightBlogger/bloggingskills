@@ -3,24 +3,61 @@
 The canonical version table. Each skill carries its own `metadata.version`. The repo
 version tracks the collection as a whole.
 
-Repo version: 0.6.0
+Repo version: 0.7.0
 
 | Skill | Version |
 |-------|---------|
 | blog-context | 0.2.1 |
-| brand-voice | 0.3.0 |
-| house-style | 0.4.0 |
-| content-plan | 0.2.1 |
-| keyword-research | 0.4.0 |
+| brand-voice | 0.4.0 |
+| house-style | 0.5.0 |
+| content-plan | 0.2.2 |
+| keyword-research | 0.4.1 |
 | serp-analysis | 0.4.1 |
-| article | 0.6.0 |
-| humanize | 0.4.0 |
+| article | 0.7.0 |
+| humanize | 0.5.0 |
 | seo-optimize | 0.3.1 |
-| refresh | 0.3.2 |
+| refresh | 0.4.0 |
 | internal-links | 0.3.1 |
 | meta | 0.4.1 |
-| ai-seo | 0.4.0 |
-| youtube-to-blog | 0.4.1 |
+| ai-seo | 0.5.0 |
+| youtube-to-blog | 0.4.2 |
+
+## 0.7.0
+
+Built from a December 2026 research pass: Anthropic's Opus 5.6 and Sonnet 5.6 prompting
+guides, Google's December Search Console and documentation changes, new measurements of
+AI writing tells, and what writers and SEOs report on Reddit and X. The tell studies
+predate Opus 5.6, so nothing here claims to list that model's own tells.
+
+- Rulebook: tells moved, so the list did too. New entries for corrective framing
+  ("rather than," "not simply"), telling the reader something matters, benefits with no
+  cost ("without sacrificing"), and ratings with no evidence ("meaningful,"
+  "dependable"). Friendly softeners ("simply," "plenty of") join the adverbs, a spaced
+  hyphen counts as a disguised em dash, and the wrap-up line at the end of every
+  section is named as the recap that survives a cleanup.
+- Rulebook: says plainly that tells describe text, not authors, and that one hit proves
+  nothing. Lists are now a when-to-use rule, because Sonnet 5.6 follows anti-list rules
+  so closely that it stops writing lists. Derived numbers get recalculated.
+- `ai-seo`: corrects the advice that Search Console's AI report shows no clicks. It has
+  since 2026-12-01. Ranking is now named as the gate, self-ranked "best X" lists as a
+  tactic that stopped working, and pages that collect AI impressions without clicks as
+  the thing to fix. Evidence adds the first studies built on Google's own click data.
+- `refresh`: the update list adds the December core update (Dec 2 to 18) and the spam
+  update inside it (Dec 8 to 9), with the dates to compare. It holds off on big changes
+  until a week after an update finishes.
+- `article`: counts words with code, treats a stated maximum as a ceiling, never pads to
+  reach a target, and stops researching once each section has a good source. Author
+  notes list every claim to verify; the old 80-word cap could hide one.
+- `humanize`: a last step compares the rewrite with the original and removes the
+  softeners a rewrite tends to add. It corrects an author's sum that doesn't add up and
+  numbers steps crammed into a sentence, and its worked example no longer invents a
+  detail to replace a missing statistic.
+- `house-style`: an audit judges the text and never says who, or what, wrote it.
+- `brand-voice`: learns from the author's edits to a draft.
+- `keyword-research` and `content-plan` use the new AI click and query-group data;
+  `youtube-to-blog` drops its word cap on notes.
+- AGENTS.md: five authoring rules from the 5.6 guides, and a checklist of where dated
+  claims live.
 
 ## 0.6.0
 

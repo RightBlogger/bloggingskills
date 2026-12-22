@@ -70,7 +70,10 @@ skill standalone works only for the three that bundle the rulebook: `house-style
 
 Current models (GPT-6, Claude, and the rest) follow skill files closely, so a
 skill's wording is its behavior. These rules come from OpenAI's and Anthropic's
-current prompting guides:
+current prompting guides (last checked 2026-12-22 against Anthropic's
+[Opus 5.6](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-6)
+and [Sonnet 5.6](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-sonnet-5-6)
+guides):
 
 - Lead with the outcome. Say what the skill produces and when it's done (a "You're
   done when" line), then the method. Number steps only where order matters.
@@ -100,12 +103,30 @@ current prompting guides:
 - A sample beats an adjective. Models imitate examples far more closely than they
   follow "conversational" or "punchy," and they copy everything the examples share,
   so pick samples that differ in everything except the thing you want copied.
+- Have the model measure what it can't estimate. Current models misjudge word and
+  character counts and slip on arithmetic, so a skill with a length or a cap says to
+  count with code when possible. Say whether a number is a target or a ceiling.
+- Ask for completeness by name. Claude Opus 5.6 writes tersely by default, so "keep
+  it short" and word caps on notes make it drop facts. Say what must never be left
+  out (claims to verify, failures, assumptions) and let the length follow. Never ask
+  for clipped grammar.
+- Write formatting rules as when-to-use, not as bans. Claude Sonnet 5.6 given a
+  strict "minimize lists" prompt almost never writes one, even where steps need it.
+- Bound the research. Say when a skill has enough sources to stop, and where findings
+  land, because the user sees only the final output.
+- Delete a rule once models stop needing it. Rules written for an older model get
+  followed literally by a newer one.
 - Fix shape before words. A post's structure (a roadmap paragraph, a recap, a close
   that restates the opening) gives it away more reliably than its vocabulary, and
   rewording leaves structure intact. The rulebook's "tidy,
   self-announcing post" section is the reference.
 - Keep dated facts out of `SKILL.md`. Put numbers and studies in a reference file
   with the date and source (see `ai-seo/references/evidence.md`).
+- On a research pass, re-check what is already written before adding to it. The dated
+  claims live in `ai-seo/references/evidence.md`, `refresh/references/google-updates.md`,
+  the study citations in the rulebook, and the measurement advice in `ai-seo/SKILL.md`.
+  Search Console features change fastest. Prefer Google's own pages, and label vendor
+  studies and single Reddit posts as what they are.
 
 ## Writing style for skills
 

@@ -2,7 +2,7 @@
 name: refresh
 description: "Diagnoses why a published post lost traffic or went stale, then updates its facts, coverage, and date honestly. Use when the user says 'refresh this post', 'update this old article', 'this post lost traffic', 'my rankings dropped', or 'content decay', or asks what to fix in an old post. For tuning a draft with no decline, see seo-optimize. For choosing which posts to refresh across a blog, see content-plan."
 metadata:
-  version: 0.3.2
+  version: 0.4.0
 ---
 
 # Refresh
@@ -43,12 +43,14 @@ Match the evidence to a cause. Each one calls for a different fix.
 | Intent shift | The top results are now a different format (a tool, a list, a video) | Restructure to the format that wins |
 | Outpaced | Competitors added depth, original data, or better examples | Add the missing coverage and real information gain |
 | Cannibalized | Another page on the same site ranks for the same queries | Merge into one page and redirect the other |
-| Absorbed by AI answers | Impressions steady or rising, clicks falling, position stable | Make it the cited source (ai-seo) and give readers a reason to click |
+| Absorbed by AI answers | Impressions steady or rising, clicks falling, position stable; Search Console's generative AI report shows the page with impressions and few clicks | Make it the cited source (ai-seo) and give readers a reason to click: a tool, a template, original data |
 | Discover-only drop | Search clicks steady, Discover traffic gone | Check the headline for clickbait and the post for depth and timeliness; check the lead image is large and original |
 | Not a content problem | Deindexed, a title rewritten in the SERP, a site-wide drop, the site opted out of AI features in Search Console | Report it; editing the post won't help |
 
 If the drop lines up with a Google update window, say which one; the dated list is
-in [references/google-updates.md](references/google-updates.md). Causes often stack
+in [references/google-updates.md](references/google-updates.md). If an update is still
+rolling out or finished less than a week ago, say the numbers haven't settled and hold
+off on big changes; fixing outdated facts is always safe. Causes often stack
 (outdated and outpaced is common); name the main one first. Write
 the diagnosis before touching the text. If the evidence points to "not a content
 problem," stop there and say so.

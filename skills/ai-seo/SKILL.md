@@ -2,7 +2,7 @@
 name: ai-seo
 description: "Edits a blog post so AI answer engines (ChatGPT search, Perplexity, Google AI Overviews and AI Mode, Gemini, Claude) can lift and cite it, and separates what helps from myths like llms.txt. Use when the user wants a post cited by AI, says 'AI SEO', 'AEO', 'GEO', or 'optimize for ChatGPT', or asks about llms.txt or AI Overviews. For keyword-focused on-page work, see seo-optimize. For an old post losing clicks to AI answers, see refresh."
 metadata:
-  version: 0.4.0
+  version: 0.5.0
 ---
 
 # AI SEO
@@ -23,9 +23,11 @@ Give the user this distinction plainly, because the AEO and GEO space is full of
 paid advice that isn't backed by the engines themselves.
 
 What helps, and why:
-- Ranking. AI features retrieve from the same index and ranking systems as regular
-  search, often for several related sub-queries at once. A page that can't rank for
-  any of them rarely gets cited.
+- Ranking, first by a wide margin. AI features retrieve from the same index and
+  ranking systems as regular search, often for several related sub-queries at once. A
+  page that can't rank for any of them rarely gets cited, however well it's structured.
+  If the page ranks nowhere, say so and send the user to seo-optimize or refresh
+  before polishing passages.
 - Front-loaded answers. Engines quote the opening of a page far more than the end.
 - Self-contained, specific sentences with numbers, names, and dates. Engines quote
   sentences, not pages.
@@ -36,7 +38,11 @@ What helps, and why:
 - Freshness that's real. ChatGPT and Perplexity lean toward recently updated pages,
   and a substantive update is worth showing with a visible date.
 - Mentions elsewhere. Engines weigh what other sites, forums, and videos say about a
-  brand, not only what the brand says about itself.
+  brand, not only what the brand says about itself. Earned ones, that is: Google says
+  chasing inauthentic mentions helps less than it seems, and its spam policy now
+  covers attempts to manipulate AI answers.
+- A reason to click. AI answers absorb definitions and send visits to pages where the
+  reader can do something: a tool, a template, original data, a comparison to keep.
 
 What doesn't, per Google's own guidance on AI search:
 - An `llms.txt` file. Google Search ignores it, and there's no evidence it earns
@@ -47,8 +53,10 @@ What doesn't, per Google's own guidance on AI search:
   most sites.
 - A separate page for every phrasing of a question. That's scaled content abuse, and
   it can get a site demoted.
-- Self-ranked "best X" lists that put the publisher first. Engines tend to cite those
-  pages while leaving the publisher out of the answer.
+
+And one that stopped working, per a 2026 citation study:
+- Self-ranked "best X" lists that include the publisher. AI Overviews cited them far
+  less by late 2026, while lists that left the publisher out held steady.
 
 [references/evidence.md](references/evidence.md) has the sources and numbers behind
 these, dated. Cite them when the user asks why.
@@ -121,8 +129,13 @@ One answer-first opening is the point. Don't stack summary boxes.
    reviewed, a YouTube video if the topic suits one, and how to watch results. AI
    referrers (chatgpt.com, perplexity.ai, gemini.google.com, copilot.microsoft.com,
    claude.ai) belong in their own analytics channel. Search Console's generative AI
-   report and Bing's AI Performance report show citations and impressions but not
-   clicks, so read them as visibility, not traffic.
+   report shows impressions, clicks, and click-through rate for AI Overviews and AI
+   Mode by page, and its Insights report groups the queries and gives an impression
+   share (the groups are still rolling out). Neither gives individual queries or a
+   position. Point the user at pages with many AI impressions and almost no clicks,
+   which need a reason to click, and at topics with a low impression share, which need
+   better coverage. Bing's AI Performance report shows citations without clicks, so
+   read that one as visibility.
 
 Don't restate the post back to the user.
 

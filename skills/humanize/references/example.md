@@ -36,19 +36,14 @@ Because most sentences are tells, this is a Scope case (Method step 6): rewrite 
 argument, don't patch sentence by sentence. The argument is small and true: teams lose
 time to tool sprawl, and consolidating onto one platform helps.
 
-## After (same length, same claim, human)
+## After (same claim, shorter because the padding was the tell)
 
-> Picking a project management tool is one of those decisions that quietly shapes how a
-> team spends its days. Get it wrong and the cost compounds.
+> Picking a project management tool shapes how a team spends its days. Most teams have
+> more tools than they can keep up with, and the software that promised to speed up the
+> work ends up slowing it down. It's a tax on everything they do.
 >
-> Most teams lose more time to their tools than to their workload. The software that
-> promised to speed things up ends up slowing everyone down: an hour lost switching
-> apps, another hunting for a file. Over a week that adds up, and it
-> works like a tax on everything the team is trying to ship.
->
-> The fix is usually consolidation. Startups and large companies alike are moving their
-> work onto one platform instead of stitching five together. When the tool fits, the
-> hours spent switching apps come back.
+> The fix is one platform. Startups and big companies are both moving their work onto
+> one, and the right choice can change how much a team gets done.
 
 What changed, and why:
 
@@ -56,11 +51,8 @@ What changed, and why:
   concrete image (the "tax"), since that was the draft's best line. Cut only the "Think
   of it as" frame around it.
 - Removed every banned phrase, the false range, and the AI-ese stack.
-- Replaced "Studies show countless hours" with a concrete, honest picture ("an hour lost
-  switching apps") instead of a fake statistic. If a real number existed it would go
-  here; since none was given, the rewrite doesn't invent one. When a fact you need is
-  missing, flag it to the user rather than launder it into vagueness.
+- Cut "Studies show countless hours." No study was named, so the claim goes, and the
+  notes ask the author for the real thing: how many hours their own team loses, and to
+  what. Don't fill the gap with an invented detail ("an hour lost switching apps"). It
+  sounds honest and is just as made up as the statistic.
 - Varied sentence openings and lengths so no rhythm repeats.
-
-Note: "quietly" survives once, where it does real work rather than inflating. One
-instance is fine. The original's problem was the pile-up, not any single word.

@@ -2,7 +2,7 @@
 name: humanize
 description: "Rewrites AI-sounding prose so it reads like a person wrote it, removing AI tells (em dashes, 'it's not X, it's Y', model vocabulary, stock openers) while keeping every fact. Use when the user says 'humanize this', 'de-slop', 'this sounds like AI', 'robotic', 'like ChatGPT', or 'too many em dashes', or asks why a draft feels off. For a report without a rewrite, see house-style. For matching a specific person's voice, see brand-voice. For a new post, see article."
 metadata:
-  version: 0.4.0
+  version: 0.5.0
 ---
 
 # Humanize
@@ -41,19 +41,23 @@ original length. Cutting padding or flagged unsourced claims can take it shorter
 2. Shape. Structure gives a draft away before its words do, and rewording doesn't
    change it. Cut a roadmap paragraph ("In this post, we'll cover..."), and keep a
    direct answer in the intro. If the cuts leave the intro empty, open with the
-   post's bottom line, built from facts already in the body. Cut a takeaways box or recap section that repeats the
-   body, unless the post is a long reference piece and the close doesn't also recap;
+   post's bottom line, built from facts already in the body. Cut a takeaways box or
+   recap section that repeats the body, unless the post is a long reference piece and
+   the close doesn't also recap;
    move any fact found only in the box into the body. If the conclusion recaps the
    opening or the body, rewrite it to end on the next step, a caveat, or the last
    real point, and keep the conclusion itself. Rewrite old-way-versus-new-way framing
    nobody defends. A post with nothing for the reader to use, or a voice with no
    person in it, needs material you don't have: name it in the notes. These are
    deletions and one rewritten close, not a reorganized draft.
-3. Sentences. Rewrite negative reframes ("it's not X, it's Y"), self-answered
+3. Sentences. Rewrite negative reframes ("it's not X, it's Y"), corrective framing
+   ("rather than," "not simply"), lines that announce importance ("this matters
+   because"), wrap-up lines that restate their own section, self-answered
    questions ("The result? Devastating."), stacked threes, participle padding,
    mannered metaphors, and signposted conclusions into direct statements.
 4. Cadence. Apply the rulebook's sentence-length and sentence-start rules (under
-   Rhythm and paragraphs), and leave paragraphing and lists as the author set them.
+   Rhythm and paragraphs), and leave paragraphing and lists as the author set them. The
+   one exception is a run of steps crammed into a sentence or two: number them.
    Aim for spread, not shortness: a run of five-word sentences is its own tell.
 5. Frequency. For everything else in the rulebook, fix repeats and stacks and leave
    single honest uses alone. Scale to length: what a 2,000-word post can carry once
@@ -68,14 +72,19 @@ original length. Cutting padding or flagged unsourced claims can take it shorter
    notes. Cut vague authority ("studies show," "experts say") and any claim of
    experience the draft doesn't make, per the no-fabrication rule. If the draft
    contradicts itself (two different numbers for one thing), keep the body's
-   version and flag the conflict. If the
+   version and flag the conflict. If a total or difference doesn't match the
+   author's own figures, correct it and say so in the notes. If the
    context file's "Experience and proof" section holds a real detail that would
    fill the gap, suggest it in the notes instead of adding it yourself.
 8. Voice pass. Reread the rewrite against the recorded voice. If it could have come
    from any competent writer, it isn't done: apply the voice's point of view, humor,
    rhythm, and signature moves until someone who reads this blog would recognize it.
    With no recorded voice, aim for a plain, specific, slightly opinionated register
-   rather than neutral filler, and keep the draft's point of view.
+   and keep the draft's point of view.
+9. Check what you added. Rewrites bring in tells of their own, mostly friendly
+   softeners (genuinely, honestly, simply, plenty of, essentially) and a spaced hyphen
+   where a dash used to be. Compare your version with the original and take out any the
+   author didn't write.
 
 Make one pass through these steps, then stop. A second pass that hunts only for
 tells tends to make text worse: it removes the author's voice and replaces one
